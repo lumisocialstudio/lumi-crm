@@ -63,15 +63,10 @@
       { "id": "s58", "brand": "BetterHelp", "contact": "contact@betterhelp.com", "date": "2026-11-02", "notes": "UGC collab pitch. Followed up 2026-11-16." },
       { "id": "s59", "brand": "Hume Health", "contact": "growth@cubert.co", "date": "2026-11-01", "notes": "UGC collab pitch via Cubert growth contact. Followed up 2026-11-16." },
       { "id": "s61", "brand": "Daals", "contact": "pr@daals.co.uk", "date": "2026-12-03", "notes": "UGC collab pitch (Daals x Jas UGC Collab) — bedroom makeover content featuring the Egerie Curved Headboard bed." },
-      { "id": "s62", "brand": "Simba", "contact": "affiliates@simbasleep.com", "date": "2026-12-08", "notes": "UGC collab pitch (Jas x Simba UGC Collab) — January content; idea: evening wind-down video (making the bed, lamps on, getting cosy)." },
-      { "id": "s63", "brand": "Symprove", "contact": "partners@symprove.com", "date": "2026-12-08", "notes": "UGC collab pitch (Jas x Symprove UGC Collab) — January content." },
       { "id": "s64", "brand": "Bio&Me", "contact": "hello@bioandme.co.uk", "date": "2026-12-08", "notes": "UGC collab pitch (Jas x Bio&Me UGC Collab) — January content." },
       { "id": "s65", "brand": "Papier", "contact": "community@papier.com", "date": "2026-12-08", "notes": "UGC collab pitch (Jas x Papier UGC Collab) — January content." },
-      { "id": "s66", "brand": "The INKEY List", "contact": "pr@theinkeylist.com", "date": "2026-12-08", "notes": "UGC collab pitch (Jas x The INKEY List UGC Collab) — January content." },
-      { "id": "s67", "brand": "Zooki", "contact": "hello@zooki.com", "date": "2026-12-08", "notes": "UGC collab pitch (Jas x Zooki UGC Collab) — January content." },
       { "id": "s68", "brand": "Free Soul", "contact": "hello@freesoul.com", "date": "2026-12-08", "notes": "UGC collab pitch (Jas x Free Soul UGC Collab) — January content." },
-      { "id": "s69", "brand": "Vitabiotics", "contact": "pr@vitabiotics.com", "date": "2026-12-08", "notes": "UGC collab pitch (Jas x Vitabiotics UGC Collab) — January content." },
-      { "id": "s70", "brand": "Revive Collagen", "contact": "support@revivecollagen.co.uk", "date": "2026-12-08", "notes": "UGC collab pitch (Jas x Revive Collagen UGC Collab) — January content." }
+      { "id": "s69", "brand": "Vitabiotics", "contact": "pr@vitabiotics.com", "date": "2026-12-08", "notes": "UGC collab pitch (Jas x Vitabiotics UGC Collab) — January content." }
     ],
     "replied": [
       { "id": "r01", "brand": "Skin + Me", "contact": "hello@skinandme.com", "date": "2026-06-03", "lastReply": "2026-06-08", "notes": "Leny confirmed paid UGC programme. Affiliate signup sent. WARM LEAD — follow up to convert to paid trial pack." },
@@ -98,14 +93,19 @@
       { "id": "r22", "brand": "WE. ARE. REGULAR", "contact": "contact@weareregular.com", "date": "2026-11-03", "lastReply": "2026-11-16", "notes": "Replied 2026-11-16: not actively exploring UGC direct at the moment, will keep on file (polite decline). Pitched 2026-11-03, followed up 2026-11-16." },
       { "id": "r23", "brand": "SOLSKIN", "contact": "hello@solskin.com", "date": "2026-11-19", "lastReply": "2026-11-19", "notes": "Freelance creator pitch (Jas x SOLSKIN). Customer service auto-reply received, response within 24 hours." },
       { "id": "r24", "brand": "DÈS VU", "contact": "info@des-vu.com", "date": "2026-11-19", "lastReply": "2026-11-19", "notes": "Freelance content pitch, also apply@des-vu.com. Zendesk auto-ack received (request 35923)." },
-      { "id": "r25", "brand": "Riptide", "contact": "hello@riptide.agency", "date": "2026-11-19", "lastReply": "2026-11-19", "notes": "UGC creator pitch (UK briefs). Tony Hutchinson (tony@riptide.agency) replied 2026-11-19: added to their UGC creator database, will reach out when a suitable brief comes up." }
+      { "id": "r25", "brand": "Riptide", "contact": "hello@riptide.agency", "date": "2026-11-19", "lastReply": "2026-11-19", "notes": "UGC creator pitch (UK briefs). Tony Hutchinson (tony@riptide.agency) replied 2026-11-19: added to their UGC creator database, will reach out when a suitable brief comes up." },
+      { "id": "r26", "brand": "Simba", "contact": "affiliates@simbasleep.com", "date": "2026-12-08", "lastReply": "2026-12-08", "notes": "UGC collab pitch (Jas x Simba UGC Collab) — January evening wind-down video idea. Giedre Hebadj (Partnerships Lead) replied 2026-12-08: looped in the Social Team (Creator.Requests@simbasleep.com) to discuss opportunities." },
+      { "id": "r27", "brand": "Symprove", "contact": "partners@symprove.com", "date": "2026-12-08", "lastReply": "2026-12-08", "notes": "UGC collab pitch (Jas x Symprove UGC Collab). Adelina Babii (Affiliate Marketing) replied 2026-12-08: focusing on affiliate programme, not paid UGC — invited to join via Tano (app.tano.ai/creator-signup/cmwwd2ugu002nojgswd4oo88); let her know once set up." },
+      { "id": "r28", "brand": "Zooki", "contact": "hello@zooki.com", "date": "2026-12-08", "lastReply": "2026-12-08", "notes": "UGC collab pitch (Jas x Zooki UGC Collab). Auto-ack received: team will respond during support hours (Mon–Fri 9–5 UK)." },
+      { "id": "r29", "brand": "Revive Collagen", "contact": "support@revivecollagen.co.uk", "date": "2026-12-08", "lastReply": "2026-12-08", "notes": "UGC collab pitch (Jas x Revive Collagen UGC Collab). Reamaze auto-ack: personal response within 48 hours (Mon–Fri), high volume." }
     ],
     "bounced": [
       { "id": "b01", "brand": "Dr Barbara Sturm", "contact": "press@drsturm.com", "date": "2026-06-05", "notes": "All 3 contact addresses blocked outright." },
       { "id": "b02", "brand": "Luk Beautifood", "contact": "teneale@lukbeautifood.com", "date": "2026-06-11", "notes": "All personal addresses bounced across 2 attempts." },
       { "id": "b03", "brand": "Easy Prep", "contact": "hello@easyprep.au", "date": "2026-06-06", "notes": "Email address invalid." },
       { "id": "b04", "brand": "Nutra Life", "contact": "hello@nutralife.com", "date": "2026-06-05", "notes": ".com address bounced, .com.au unconfirmed." },
-      { "id": "b05", "brand": "Shaishaishai", "contact": "cs@shaishaishai.kr", "date": "2026-06-07", "notes": "Korean contact bounced, US address delivered." }
+      { "id": "b05", "brand": "Shaishaishai", "contact": "cs@shaishaishai.kr", "date": "2026-06-07", "notes": "Korean contact bounced, US address delivered." },
+      { "id": "b06", "brand": "The INKEY List", "contact": "pr@theinkeylist.com", "date": "2026-12-08", "notes": "UGC collab pitch (Jas x The INKEY List UGC Collab) undeliverable 2026-12-08: pr@ inbox forwards externally and the forward was rejected (550 5.7.520, external forwarding blocked). Need an alternative contact." }
     ],
     "closedWon": [
       { "id": "w01", "brand": "Nanoleaf", "contact": "Leslie@nanoleaf.me", "date": "2026-06-08", "notes": "Paid UGC deal completed. Testimonial secured for portfolio." }
