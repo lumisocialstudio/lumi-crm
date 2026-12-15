@@ -66,7 +66,8 @@
       { "id": "s64", "brand": "Bio&Me", "contact": "hello@bioandme.co.uk", "date": "2026-12-08", "notes": "UGC collab pitch (Jas x Bio&Me UGC Collab) — January content." },
       { "id": "s65", "brand": "Papier", "contact": "community@papier.com", "date": "2026-12-08", "notes": "UGC collab pitch (Jas x Papier UGC Collab) — January content." },
       { "id": "s68", "brand": "Free Soul", "contact": "hello@freesoul.com", "date": "2026-12-08", "notes": "UGC collab pitch (Jas x Free Soul UGC Collab) — January content." },
-      { "id": "s69", "brand": "Vitabiotics", "contact": "pr@vitabiotics.com", "date": "2026-12-08", "notes": "UGC collab pitch (Jas x Vitabiotics UGC Collab) — January content." }
+      { "id": "s69", "brand": "Vitabiotics", "contact": "pr@vitabiotics.com", "date": "2026-12-08", "notes": "UGC collab pitch (Jas x Vitabiotics UGC Collab) — January content." },
+      { "id": "s70", "brand": "Nanoleaf", "contact": "leslie@nanoleaf.me", "date": "2026-12-15", "notes": "Retainer re-pitch to past client (Jas x Nanoleaf UGC partnership) — new-year work; 2 videos/month $1,000 USD w/ 30-day usage or 4/month $1,800 w/ 60-day usage. Original paid deal remains under Closed Won (w01)." }
     ],
     "replied": [
       { "id": "r01", "brand": "Skin + Me", "contact": "hello@skinandme.com", "date": "2026-06-03", "lastReply": "2026-06-08", "notes": "Leny confirmed paid UGC programme. Affiliate signup sent. WARM LEAD — follow up to convert to paid trial pack." },
@@ -108,7 +109,7 @@
       { "id": "b06", "brand": "The INKEY List", "contact": "pr@theinkeylist.com", "date": "2026-12-08", "notes": "UGC collab pitch (Jas x The INKEY List UGC Collab) undeliverable 2026-12-08: pr@ inbox forwards externally and the forward was rejected (550 5.7.520, external forwarding blocked). Need an alternative contact." }
     ],
     "closedWon": [
-      { "id": "w01", "brand": "Nanoleaf", "contact": "Leslie@nanoleaf.me", "date": "2026-06-08", "notes": "Paid UGC deal completed. Testimonial secured for portfolio." }
+      { "id": "w01", "brand": "Nanoleaf", "contact": "Leslie@nanoleaf.me", "date": "2026-06-08", "notes": "Paid UGC deal completed. Testimonial secured for portfolio. Retainer re-pitch sent 2026-12-15 (see Sent s70)." }
     ]
   },
   "invoices": [
